@@ -1,0 +1,6 @@
+{
+  "name": "Nexora Supply",
+  "description": "Premium electronics, smart devices, gaming accessories, and modern digital lifestyle products. Elevate Your Everyday.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
